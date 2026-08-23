@@ -5,6 +5,6 @@
     "author": "ballzyxx",
     "description": "Client-side crit font/effect changer.",
     "servers": [
-        "https://cdn.jsdelivr.net/gh/ballzyxx/tera-crit-effect-changer@main/"
+        "https://cdn.jsdelivr.net/gh/ballzyxx/tera-crit-effect-changer@v2.7/"
     ]
 }
