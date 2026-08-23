@@ -1,0 +1,10 @@
+{
+    "disableAutoUpdate": false,
+    "name": "Tera-Crit-Effect-Changer",
+    "version": "2.0",
+    "author": "melaxrinos199291",
+    "description": "Client-side crit font/effect changer.",
+    "servers": [
+        "https://cdn.jsdelivr.net/gh/melaxrinos199291/tera-crit-effect-changer@main/"
+    ]
+}
