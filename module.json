@@ -1,7 +1,7 @@
 {
     "disableAutoUpdate": false,
     "name": "Tera-Crit-Effect-Changer",
-    "version": "2.1",
+    "version": "2.0",
     "author": "ballzyxx",
     "description": "Client-side crit font/effect changer.",
     "servers": [
