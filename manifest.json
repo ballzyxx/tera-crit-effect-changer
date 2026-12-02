@@ -1,8 +1,9 @@
 {
     "files": {
-        "README.md": "e40cfe96880c9379561a88982865cc434456dedb38794ae74ee0b079579799a7",
-        "index.js": "00301d39b10e72dc136869b3f2930231a2e6883d42609bf11b4772518811fef5",
-        "module.json": "765496359f98dd37262be653a5bf1a7dad275ceadc50116643bb159834f75467"
+        "README.md": "f9e573f99e376306629e1445120fad5f09df5e63669559fa5a3c35f5991fa213",
+        "index.js": "e38321308bb82625fd5d077e4897665bcc70d0d1bcf3135cbd072c2dcf25678f",
+        "module.json": "4e8b14a87dd94cb92580eacc44b62a73e28512370a04548a9576c56a7754b41b",
+        "settings_migrator.js": "d7f2f2c04f4c41273d580d19eac5d7ab962019cb0ab8637d9d391391e89ce446"
     },
     "defs": {
         "S_FONT_SWAP_INFO": 3

@@ -9,7 +9,8 @@ const OUT = path.join(ROOT, 'manifest.json');
 const FILE_ENTRIES = [
     "README.md",
     "index.js",
-    "module.json"
+    "module.json",
+    "settings_migrator.js"
 ];
 const DEFS = {
     "S_FONT_SWAP_INFO": 3

@@ -11,4 +11,4 @@ This is a client side mod and does not actually give you the effect, merely chan
 
 Command | Argument(s) | Usage | Description
 ---|---|---|---
-**!crit** | 0, 1, 2 | !crit [type] | Changes the crit effect. 0 is off, 1 is dragon, 2 is phoenix 3 is griffon 4 is Icedragon?
+**!crit** | 0-8 | !crit [type] | Changes the crit effect and saves it in `config.json`. 0 is off, 1 is dragon, 2 is phoenix, 3 is griffon, 4 is ice dragon, 5-8 are the other crit fonts in the server's `FontSwapData.xml`.

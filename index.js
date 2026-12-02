@@ -1,6 +1,13 @@
+'use strict';
+
+// Crit font ids. This server's FontSwapData.xml has 1-8; 0 turns the override off.
+const MAX_EFFECT = 8;
+const USAGE = 'Usage: !crit [0-8]  (0 = off, 1 = dragon, 2 = phoenix, 3 = griffon, 4 = ice dragon, 5-8 = other crit fonts)';
+
 module.exports = function Crit_Mod(mod) {
 
-    let defaultEffect = 1; // 0=off, 1=dragon, 2=phoenix, 3=griffon, 4=icedragon
+    const isValid = (n) => Number.isInteger(n) && n >= 0 && n <= MAX_EFFECT;
+    let defaultEffect = mod.settings && isValid(mod.settings.effect) ? mod.settings.effect : 1;
 
     function applyCritEffect() {
         if (defaultEffect > 0) {
@@ -30,14 +37,22 @@ module.exports = function Crit_Mod(mod) {
         });
     });
 
-    mod.command.add('crit', (abn) => {
-        if (abn === undefined) {
-            mod.command.message(`Current default: ${defaultEffect}. Usage: !crit [0-4]`);
+    mod.command.add('crit', (arg) => {
+        if (arg === undefined) {
+            mod.command.message(`Current crit effect: ${defaultEffect}. ${USAGE}`);
             return;
         }
-        abn = parseInt(abn);
-        defaultEffect = abn;
+        const n = /^\d+$/.test(String(arg).trim()) ? Number(arg) : NaN;
+        if (!isValid(n)) {
+            mod.command.message(`"${arg}" is not a crit effect. ${USAGE}`);
+            return;
+        }
+        defaultEffect = n;
+        if (mod.settings) {
+            mod.settings.effect = n;
+            try { if (typeof mod.saveSettings === 'function') mod.saveSettings(); } catch (_) {}
+        }
         applyCritEffect();
-        mod.command.message(`Crit effect set to ${abn}.`);
+        mod.command.message(`Crit effect set to ${n} (saved).`);
     });
 };
